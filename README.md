@@ -53,7 +53,7 @@ I believe in continuous learning and developing skills through practical impleme
 ### 🤝 Let's Connect
 
 - **GitHub:** [@Sabelo911](https://github.com/Sabelo911)
-- **LinkedIn:** [Connect with me](YOUR_LINKEDIN_URL)
+- **LinkedIn:** [Connect with me](in/sabelomkhize911)
 - **Portfolio:** Coming soon
 
 ---
