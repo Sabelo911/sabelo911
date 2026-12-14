@@ -1,21 +1,61 @@
-# Hi, I'm (Sabelo)
+# Hi, I'm Sabelo Mkhize 👋
 
-ICT Applications Development graduate from Durban University of Technology.
+### Software Developer | ICT Application Development Graduate
 
-## Technical toolkit
+I'm a software developer passionate about building practical, scalable and user-focused applications.
 
-- ASP.NET C#
+I hold a Diploma in ICT Application Development from Durban University of Technology and enjoy developing solutions that address real-world business and operational challenges.
+
+My interests include backend development, enterprise application development, database engineering, cloud technologies and AI-powered applications.
+
+### 🛠️ Technical Skills
+
+**Languages & Web Technologies**
+- C#
 - Python
-- HTML / CSS / JavaScript
+- JavaScript
+- HTML5 & CSS3
 
-## Currently
+**Frameworks & Development**
+- ASP.NET Core
+- ASP.NET MVC
+- Entity Framework
+- RESTful APIs
+- Bootstrap
 
-Building projects, strengthening fundamentals, and working toward front-end and full-stack development.
+**Databases**
+- Microsoft SQL Server
+- Database Design
+- SQL & Data Management
 
-## Daily practice
+**Tools & Technologies**
+- Git & GitHub
+- Microsoft Azure
+- Visual Studio
+- Visual Studio Code
 
-Coding every day. No shortcuts. Just consistent progress.
+### 🚀 What I'm Working Towards
 
-## Connect
+- Building reliable enterprise web applications.
+- Improving my cloud development and deployment skills.
+- Exploring artificial intelligence and application integration.
+- Strengthening software testing and development practices.
+- Continuously improving through practical projects and professional learning.
 
-www.linkedin.com/in/sabelomkhize911
+### 💻 Featured Projects
+
+I'm currently refining and documenting my software projects. This section will showcase selected applications, their technologies, architecture and live demonstrations.
+
+### 📚 Continuous Learning
+
+I believe in continuous learning and developing skills through practical implementation, technical exploration and industry-recognised learning pathways.
+
+### 🤝 Let's Connect
+
+- **GitHub:** [@Sabelo911](https://github.com/Sabelo911)
+- **LinkedIn:** [Connect with me](YOUR_LINKEDIN_URL)
+- **Portfolio:** Coming soon
+
+---
+
+*Building solutions. Learning continuously. Growing through software engineering.*
