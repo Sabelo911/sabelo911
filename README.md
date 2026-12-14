@@ -1,3 +1,6 @@
+![Sabelo Mkhize - Software Developer](github-banner.png)
+
+---
 # Hi, I'm Sabelo Mkhize 👋
 
 ### Software Developer | ICT Application Development Graduate
